@@ -3,8 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arnav Kirti</title>
-<meta name="description" content="Arnav Kirti — developer, IIT Roorkee. Full-stack and web3.">
+<title>Arnav Kirti — Full-stack &amp; Bitcoin engineer</title>
+<meta name="description" content="Arnav Kirti — full-stack and Bitcoin/web3 engineer, IIT Roorkee '27. Summer of Bitcoin '26 (#2 all-time Shopstr contributor). Available full-time from July 2027.">
+<link rel="canonical" href="https://arnavkirti.github.io/">
+
+<!-- Link previews (LinkedIn, X, Slack, WhatsApp). og.png must sit next to this file. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arnavkirti.github.io/">
+<meta property="og:title" content="Arnav Kirti — Full-stack & Bitcoin engineer">
+<meta property="og:description" content="IIT Roorkee '27 · Summer of Bitcoin '26 (#2 all-time Shopstr contributor) · Available full-time from July 2027">
+<meta property="og:image" content="https://arnavkirti.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ArnavKirti">
+<meta name="twitter:title" content="Arnav Kirti — Full-stack & Bitcoin engineer">
+<meta name="twitter:description" content="IIT Roorkee '27 · Summer of Bitcoin '26 (#2 all-time Shopstr contributor) · Available full-time from July 2027">
+<meta name="twitter:image" content="https://arnavkirti.github.io/og.png">
+
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23c2410c'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif'>A</text></svg>">
 
 <!-- =====================================================================
@@ -12,82 +28,90 @@
      - Add an item: copy a { ... }, paste it, change the text.
      - Remove an item: delete its { ... },
      - Leave link: "" if there's no link — it just won't show one.
+     - Projects: optional  demo: "https://..."  shows a "Live demo" link;
+       optional  private: "..."  shows a muted note when there is no repo link.
      - Delete a whole section's items (make it [] ) and it disappears.
      ===================================================================== -->
 <script>
 const SITE = {
   name: "Arnav Kirti",
-  about: "Final-year B.Tech at IIT Roorkee. I build full-stack and web3 products, and I like testing them properly. Summer of Bitcoin '26, hackathon winner, 2nd Dan black belt in taekwondo.",
+  about: "Final-year B.Tech at IIT Roorkee. I build full-stack and Bitcoin/web3 products, and I like testing them properly: #2 all-time contributor to Shopstr in Summer of Bitcoin '26, multiple hackathon wins, 2nd Dan black belt in taekwondo.",
+
+  // Shown as a highlighted line under the intro. Set to "" to hide.
+  status: "Looking for full-time software engineering roles from July 2027 · open to remote",
+
+  // Shown as buttons under the status line.
+  cta: [
+    { label: "Email me",        url: "mailto:arnav.tkd@gmail.com" },
+    { label: "Resume",          url: "resume.pdf" },
+    { label: "Web3 resume",     url: "resume-web3.pdf" }
+  ],
 
   links: [
     { label: "GitHub",   url: "https://github.com/arnavkirti" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/arnav-kirti-49616a1b9/" },
-    { label: "X",        url: "https://x.com/ArnavKirti" },
-    { label: "Email",    url: "mailto:arnav.tkd@gmail.com" },
-    { label: "Resume",   url: "resume.pdf" }
+    { label: "X",        url: "https://x.com/ArnavKirti" }
   ],
 
   experience: [
-    { role: "Open Source Contributor", org: "Summer of Bitcoin · Shopstr", date: "May – Sep 2026", link: "https://github.com/shopstr-eng/shopstr",
-      note: "#2 all-time contributor to Shopstr (93 commits, 39K+ lines). Built the CI merge gate and scaled the suite to 2,610 Jest tests." },
+    { role: "Open Source Contributor", org: "Summer of Bitcoin · Shopstr", date: "May – Aug 2026",
+      link: "https://github.com/shopstr-eng/shopstr/pulls?q=is%3Apr+author%3Aarnavkirti+is%3Amerged",
+      note: "#2 all-time contributor to Shopstr, a Bitcoin/Nostr marketplace (93 commits, 39K+ lines). Built the GitHub Actions CI merge gate and scaled the suite to 2,610 Jest tests, with 98% coverage on parsers." },
     { role: "Full Stack Developer Intern", org: "M2ai", date: "May – Jul 2025", link: "",
-      note: "Shipped React + AWS features and integrated Stripe payments." },
-    { role: "Blockchain Developer Intern", org: "Blockseblock", date: "Jun – Jul 2025", link: "",
-      note: "Rust canisters and React frontends on the Internet Computer." },
+      note: "Shipped React + AWS features, cut UI latency by up to 50% and integrated Stripe payments." },
+    { role: "Blockchain Developer Intern", org: "BlockseBlock", date: "Jun – Jul 2025", link: "",
+      note: "Built Rust/Motoko canisters and React front ends for end-to-end dApps on the Internet Computer." },
     { role: "Front End Developer", org: "Orbit Opportunity and Media", date: "Apr – Jun 2025", link: "",
-      note: "Angular and React interfaces, reusable components, API integration." }
+      note: "Angular and React interfaces and reusable components; reduced load time by 30%." }
   ],
 
   projects: [
-    { name: "Defi-Dojo", award: "ETHGlobal winner", link: "https://github.com/arnavkirti/DeFi-Dojo",
-      note: "Interactive DeFi playground: simulate swaps, staking and flash loans without risking real funds.",
-      tags: ["Next.js", "Solidity", "TheGraph", "AgentKit"] },
-    { name: "Bitcoin Runes Prediction Market", award: "Tech GC '25", link: "",
-      note: "Trustless event betting on Bitcoin Runes with instant payouts; 10+ live testnet markets.",
-      tags: ["TypeScript", "Bitcoin.js", "Xverse", "React"] },
-    { name: "ERP Middleware for ICICI Bank", award: "Tech GC '25 · 1st runner-up", link: "https://github.com/arnavkirti/UnifyERP",
-      note: "One API layer that maps SAP and Oracle ERP data into a unified schema.",
-      tags: ["Node.js", "Python", "OAuth 2.0"] },
-    { name: "Compression Portal", award: "", link: "https://github.com/arnavkirti/Compresso",
-      note: "Huffman, RLE and LZ77 compression with visual explanations of each algorithm.",
-      tags: ["React", "NestJS", "TypeScript"] },
-    { name: "Food Waste Classifier", award: "", link: "",
-      note: "Image + text model that sorts hostel food waste (70% accuracy), with a trends dashboard.",
-      tags: ["TensorFlow", "OpenCV", "Flask"] },
-    { name: "Decentralised Social Media", award: "StackTooDeep winner", link: "https://github.com/arnavkirti/Decentralized-social-media",
-      note: "On-chain posts and interactions with a live Twitter feed.",
-      tags: ["Solidity", "React", "Ethers.js"] },
-    { name: "Crypto Advisor", award: "Mira Hackathon", link: "https://github.com/arnavkirti/Crypto-Advisor",
-      note: "AI investment advisor that suggests how to split a budget across chains, tokens and NFTs, with live market charts.",
-      tags: ["React", "Mira Flows", "CoinGecko API"] },
-    { name: "Aura-Land", award: "StackTooDeep V2.0 winner", link: "https://github.com/arnavkirti/Aura-Land",
-      note: "Cross-chain NFT game: mint characters, trade and battle NPCs and other players, earn soulbound achievements.",
-      tags: ["Next.js", "Phaser.js", "Solidity", "Socket.io"] }
+    { name: "Bitcoin Runes Prediction Market", award: "Tech GC '25 · 1st runner-up", link: "", private: "Code on request",
+      note: "Trustless event betting natively on Bitcoin using Runes, with oracle-based settlement and instant payouts across 10+ live testnet markets.",
+      tags: ["TypeScript", "Bitcoin.js", "Runes", "Xverse", "React"] },
+    { name: "Defi-Dojo", award: "ETHGlobal · AgentKit prize", link: "https://github.com/arnavkirti/DeFi-Dojo",
+      note: "Gamified DeFi playground with AI agent tutors: simulate swaps, staking and flash loans without risking real funds.",
+      tags: ["Next.js", "Solidity", "Coinbase AgentKit", "TheGraph"] },
+    { name: "HelixScan", award: "", link: "https://github.com/arnavkirti/HelixScan",
+      note: "Solana-to-PostgreSQL indexer on Helius webhooks, with a Go/Fiber backend in Docker. 99% webhook delivery reliability for 10+ early testers.",
+      tags: ["Go", "Fiber", "PostgreSQL", "Docker", "Next.js"] },
+    { name: "UnifyERP", award: "Tech GC '25 · 1st runner-up", link: "https://github.com/arnavkirti/UnifyERP",
+      note: "ERP middleware built for an ICICI Bank problem statement: one API layer that maps SAP and Oracle data into a unified schema, cutting integration time by 60%.",
+      tags: ["Node.js", "Python", "OAuth 2.0", "JSON Schema"] },
+    { name: "Food Waste Classifier", award: "", link: "", private: "Code on request",
+      note: "Image + text model that sorts hostel food waste with 70% accuracy, served in a Flask + React trends dashboard.",
+      tags: ["TensorFlow", "OpenCV", "Flask", "React"] },
+    { name: "Compresso", award: "", link: "https://github.com/arnavkirti/Compresso",
+      note: "Huffman, RLE and LZ77 compression (up to 40% smaller files), with visual explanations of each algorithm.",
+      tags: ["React", "NestJS", "TypeScript"] }
   ],
 
+  // Shown under the project list. Set to "" to hide.
+  moreProjects: "https://github.com/arnavkirti?tab=repositories",
+
   achievements: [
-    { title: "ETHGlobal Agentic Ethereum — AgentKit pool prize", date: "2025" },
-    { title: "StackTooDeep V2.0 — Open Track and UniDAO Track winner", date: "" },
-    { title: "StackTooDeep — Freshers' Track winner", date: "2024" },
+    { title: "ETHGlobal Agentic Ethereum — Coinbase AgentKit pool prize", date: "2025" },
     { title: "Tech GC '25 — 1st runner-up, ICICI Bank and BlockseBlock problem statements", date: "2025" },
+    { title: "StackTooDeep V2.0 — Open Track and UniDAO Track winner (Aura-Land)", date: "2025" },
+    { title: "StackTooDeep — Freshers' Track winner", date: "2024" },
     { title: "Blockathon, Cognizance — 2nd runner-up", date: "" },
     { title: "Taekwondo — 2nd Dan black belt; National gold (2017), silver (2019), bronze (2024)", date: "" }
   ],
 
   campus: [
     { role: "Joint Secretary, Development", org: "Cultural Council", date: "2025 – 26" },
+    { role: "Executive Member, Development", org: "Students' Technical Council (portal for 1000+ students)", date: "2024 – 25" },
     { role: "Frontend Developer", org: "Appetizer", date: "2024 – 25" },
-    { role: "Teaching Assistant, CSE-101", org: "Academic Reinforcement Program", date: "2025" },
-    { role: "Executive Member, Development", org: "Students' Technical Council", date: "2024 – 25" }
+    { role: "Teaching Assistant, CSE-101 (DSA)", org: "Academic Reinforcement Program", date: "2025" }
   ],
 
   // Blog: write the post as a Markdown file in the blog/ folder,
   // then add one line here. "slug" = the file name without .md
   writing: [
-    { title: "Confusing Heritage with Hardship", date: "May 2026",
-      link: "https://medium.com/@0x-ar3s/confusing-heritage-with-hardship-fe097170c052" },
     { title: "From GSoC Rejections to Summer of Bitcoin", date: "May 2026",
       link: "https://medium.com/@0x-ar3s/from-gsoc-rejections-to-summer-of-bitcoin-3f8dc755ccd1" },
+    { title: "Confusing Heritage with Hardship", date: "May 2026",
+      link: "https://medium.com/@0x-ar3s/confusing-heritage-with-hardship-fe097170c052" },
     { title: "Open Source Journey: Contributing to OWASP BLT", date: "Mar 2026",
       link: "https://dev.to/owaspblt/open-source-journey-contributing-to-owasp-blt-498c" },
     { title: "A Practical Guide to Writing Gas-Efficient Solidity", date: "Jun 2025",
@@ -99,13 +123,13 @@ const SITE = {
 
 <style>
   :root {
-    --bg: #fbfbf9; --fg: #1b1b1b; --muted: #6b6b6b; --line: #e7e6e1;
-    --accent: #c2410c; --chip: #f1f0ec;
+    --bg: #fbfbf9; --fg: #1b1b1b; --muted: #5c5c5c; --line: #e7e6e1;
+    --accent: #c2410c; --chip: #f1f0ec; --accent-soft: rgba(194, 65, 12, 0.08); --on-accent: #ffffff;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #111111; --fg: #ececec; --muted: #8c8c8c; --line: #262626;
-      --accent: #fb923c; --chip: #1c1c1c;
+      --bg: #111111; --fg: #ececec; --muted: #a8a8a8; --line: #2a2a2a;
+      --accent: #fb923c; --chip: #1e1e1e; --accent-soft: rgba(251, 146, 60, 0.10); --on-accent: #1b1b1b;
     }
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -117,11 +141,27 @@ const SITE = {
   main { max-width: 640px; margin: 0 auto; padding: 72px 20px 56px; }
   a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); transition: border-color .15s, color .15s; }
   a:hover { color: var(--accent); border-color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
   .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
   header h1 { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
   header p { color: var(--muted); margin-top: 10px; }
-  .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; font-size: 14px; }
+  .status {
+    display: flex; align-items: baseline; gap: 10px; margin-top: 18px; padding: 10px 14px;
+    background: var(--accent-soft); border-left: 2px solid var(--accent); border-radius: 4px;
+    color: var(--fg); font-size: 15px;
+  }
+  .status::before {
+    content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%;
+    background: #22c55e; transform: translateY(-1px);
+  }
+  .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .cta a {
+    border: 1px solid var(--line); border-radius: 6px; padding: 7px 14px; font-size: 14px; font-weight: 500;
+  }
+  .cta a:first-child { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .cta a:first-child:hover { color: var(--on-accent); filter: brightness(1.08); }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 14px; }
 
   section { margin-top: 52px; }
   h2 {
@@ -136,8 +176,11 @@ const SITE = {
   .date { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
   .note { color: var(--muted); font-size: 15px; margin-top: 3px; }
   .badge { color: var(--accent); font-size: 12.5px; margin-left: 8px; font-weight: 400; }
+  .extra { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px; font-size: 13.5px; }
+  .private { color: var(--muted); font-style: italic; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
   .tags span { font-size: 12px; background: var(--chip); color: var(--muted); padding: 2px 8px; border-radius: 4px; }
+  .more { margin-top: 14px; font-size: 14px; color: var(--muted); }
   .compact .item { padding: 9px 0; }
   .compact .title { font-weight: 400; }
 
@@ -151,13 +194,20 @@ const SITE = {
 </style>
 </head>
 <body>
-<main id="app"></main>
+<main id="app">
+  <!-- Shown only if JavaScript is off (and readable by simple crawlers). -->
+  <noscript>
+    <h1>Arnav Kirti</h1>
+    <p>Full-stack and Bitcoin/web3 engineer, IIT Roorkee '27. Summer of Bitcoin '26, #2 all-time Shopstr contributor. Looking for full-time roles from July 2027.</p>
+    <p><a href="mailto:arnav.tkd@gmail.com">Email</a> · <a href="resume.pdf">Resume</a> · <a href="https://github.com/arnavkirti">GitHub</a> · <a href="https://www.linkedin.com/in/arnav-kirti-49616a1b9/">LinkedIn</a></p>
+  </noscript>
+</main>
 
 <script>
   const a = (text, url) => url ? `<a href="${url}"${url.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${text}</a>` : text;
   const date = d => d ? `<span class="date mono">${d}</span>` : "";
-  const section = (title, items, cls = "") =>
-    items && items.length ? `<section class="${cls}"><h2>${title}</h2>${items.join("")}</section>` : "";
+  const section = (title, items, cls = "", after = "") =>
+    items && items.length ? `<section class="${cls}"><h2>${title}</h2>${items.join("")}${after}</section>` : "";
 
   const experience = (SITE.experience || []).map(x => `
     <div class="item">
@@ -165,12 +215,20 @@ const SITE = {
       ${x.note ? `<p class="note">${x.note}</p>` : ""}
     </div>`);
 
-  const projects = (SITE.projects || []).map(x => `
+  const projects = (SITE.projects || []).map(x => {
+    const extra = [
+      x.demo ? a("Live demo ↗", x.demo) : "",
+      !x.link && x.private ? `<span class="private">${x.private}</span>` : ""
+    ].filter(Boolean);
+    return `
     <div class="item">
       <div class="row"><span class="title">${a(x.name, x.link)}${x.award ? `<span class="badge">${x.award}</span>` : ""}</span></div>
       ${x.note ? `<p class="note">${x.note}</p>` : ""}
+      ${extra.length ? `<div class="extra">${extra.join("")}</div>` : ""}
       ${x.tags && x.tags.length ? `<div class="tags mono">${x.tags.map(t => `<span>${t}</span>`).join("")}</div>` : ""}
-    </div>`);
+    </div>`;
+  });
+  const moreProjects = SITE.moreProjects ? `<p class="more">${a("More projects on GitHub →", SITE.moreProjects)}</p>` : "";
 
   const achievements = (SITE.achievements || []).map(x => `
     <div class="item"><div class="row"><span class="title">${x.title}</span>${date(x.date)}</div></div>`);
@@ -181,15 +239,16 @@ const SITE = {
   const writing = (SITE.writing || []).map(x => `
     <div class="item"><div class="row"><span class="title">${a(x.title, x.link || (x.slug ? `post.html?p=${x.slug}` : ""))}</span>${date(x.date)}</div></div>`);
 
-  document.title = SITE.name;
   document.getElementById("app").innerHTML = `
     <header>
       <h1>${SITE.name}</h1>
       <p>${SITE.about}</p>
+      ${SITE.status ? `<p class="status">${SITE.status}</p>` : ""}
+      ${SITE.cta && SITE.cta.length ? `<div class="cta">${SITE.cta.map(l => a(l.label, l.url)).join("")}</div>` : ""}
       <nav class="links">${(SITE.links || []).map(l => a(l.label, l.url)).join("")}</nav>
     </header>
     ${section("Experience", experience)}
-    ${section("Projects", projects)}
+    ${section("Projects", projects, "", moreProjects)}
     ${section("Achievements", achievements, "compact")}
     ${section("Campus", campus, "compact")}
     ${section("Writing", writing, "compact")}
