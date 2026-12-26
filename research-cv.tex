@@ -1,0 +1,142 @@
+% Editable draft; the supplied final PDF is authoritative.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1.62cm,top=1.55cm,bottom=1.55cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{amsmath}
+
+\definecolor{ink}{HTML}{202B28}
+\definecolor{accent}{HTML}{265D55}
+\definecolor{muted}{HTML}{59665F}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,
+  pdftitle={Arnav Kirti - Academic Research CV},pdfauthor={Arnav Kirti}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\headheight}{14pt}
+\setlength{\footskip}{19pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\fancyfoot[L]{\small\color{muted} Arnav Kirti}
+\fancyfoot[R]{\small\color{muted} \thepage\ of 2}
+\color{ink}
+\raggedbottom
+\newcommand{\cvsection}[1]{\vspace{8pt}{\large\bfseries\color{accent}#1}\par\vspace{2pt}{\color{accent}\hrule height 0.55pt}\vspace{5pt}}
+\newcommand{\entry}[2]{\par\noindent{\bfseries #1}\hfill{\small\color{muted}#2}\par\vspace{1pt}}
+\newcommand{\subline}[1]{{\small\color{muted}#1}\par\vspace{2pt}}
+\newenvironment{cvitems}{\begin{list}{\textbullet}{\setlength{\leftmargin}{1.25em}\setlength{\labelwidth}{.7em}\setlength{\labelsep}{.55em}\setlength{\topsep}{1.5pt}\setlength{\itemsep}{1.9pt}\setlength{\parsep}{0pt}\setlength{\partopsep}{0pt}}}{\end{list}\vspace{4pt}}
+\newcommand{\skill}[2]{\textbf{#1} #2\par\vspace{3pt}}
+
+\begin{document}
+\begin{center}
+{\fontsize{26}{29}\selectfont\bfseries\color{accent} Arnav Kirti}\par\vspace{3pt}
+{\large B.Tech. Metallurgical \& Materials Engineering}\par\vspace{2pt}
+Indian Institute of Technology Roorkee, India\par\vspace{4pt}
+{\small\href{mailto:arnav.tkd@gmail.com}{arnav.tkd@gmail.com} \enspace$|$\enspace
+\href{https://arnavkirti.github.io/}{Website} \enspace$|$\enspace
+\href{https://github.com/arnavkirti}{GitHub} \enspace$|$\enspace
+\href{https://www.linkedin.com/in/arnav-kirti-49616a1b9/}{LinkedIn}}
+\end{center}
+\vspace{-5pt}
+
+\cvsection{Research interests}
+Computational materials science; physics-based and data-driven modelling; thin-film deposition and functional materials; multiscale simulation; uncertainty quantification and model validation.
+
+\cvsection{Education}
+\entry{Indian Institute of Technology Roorkee}{2023--2027 (expected)}
+B.Tech. in Metallurgical \& Materials Engineering \hfill \textbf{CGPA: 7.538/10} (Semester 7)\par
+\vspace{3pt}
+\textbf{Selected coursework:} Thin Film Technology (A); Engineering Analysis \& Design (A);
+Additive Manufacturing (A); Data Structures \& Algorithms (A+); Finite Element Modelling for Materials;
+Electrical and Electronic Materials; Introduction to Nanomaterials; AI/ML in Materials Engineering;
+Probability Methods in Engineering; Mathematics I--II; Characterisation Techniques for Materials.
+\par\vspace{3pt}
+{\small\color{muted} Our Lady of Fatima Sr. Sec. School: Class XII, 90.60\% (2022); Class X, 92.33\% (2020).}
+
+\cvsection{Research experience}
+\entry{Undergraduate research}{2026--Present}
+\subline{Department of Metallurgical \& Materials Engineering, IIT Roorkee \enspace$|$\enspace Advisor: Dr. Gautam Agarwal}
+\textbf{Multimodal process monitoring and X-ray CT-based defect analysis in WAAM}\par
+\begin{cvitems}
+  \item Co-developed a registration pipeline for a published wire arc additive manufacturing (WAAM) dataset (Orlyanchik et al., 2025), aligning robot, electrical, wire-feed and acoustic signals with X-ray CT across 90 mild-steel beads (1,350 usable segments).
+  \item Investigated spatial confounding and defect-label reliability; coordinate-free process features predicted layer and bead position with $R^2=0.94$ and $0.90$, respectively. Refined height registration and interior-versus-boundary flaw classification.
+  \item Compared Random Forest, histogram gradient boosting and spline-based models using five-fold layer-group-held-out validation. For the Random Forest baseline, location-only PR-AUC (0.671) exceeded process-only PR-AUC (0.592), motivating more rigorous cross-build validation.
+\end{cvitems}
+
+\cvsection{Selected computational and engineering projects}
+\entry{Monte Carlo simulation of Cu thin-film sputtering}{MTL-536 (A), 2026}
+\subline{Thin Film Technology \enspace$|$\enspace Group project}
+\begin{cvitems}
+  \item Investigated gas-phase particle transport and deposition using SIMTRA binary-collision Monte Carlo simulations of $10^6$ particles per case across five target-to-substrate distances (10--20 cm).
+  \item Quantified the simulated uniformity--efficiency trade-off: deposition particle-count variation decreased from 23.9\% to 15.4\%, while collection efficiency fell from 11.13\% to 3.00\%.
+\end{cvitems}
+\entry{Epistemic uncertainty quantification and value of information}{2026}
+\subline{Computational reliability study \enspace$|$\enspace Individual coursework}
+\begin{cvitems}
+  \item Implemented single-level and nested Monte Carlo simulations in Python to propagate aleatory and epistemic uncertainties in structural deflection, constructing probability bounds and examining convergence.
+  \item Studied the value of reduced elastic-modulus uncertainty: the simulated upper failure-probability estimate fell from 0.1386 to 0.0787 as the uncertainty interval narrowed.
+\end{cvitems}
+
+\entry{Finite element analysis of high-temperature creep}{MTL-316}
+\subline{Finite Element Modelling for Materials \enspace$|$\enspace Group project}
+\begin{cvitems}
+  \item Studied tensile creep of Inconel 718 in ANSYS Mechanical using a temperature-dependent Norton constitutive law; examined stress and creep-strain distributions.
+\end{cvitems}
+
+\newpage
+{\large\bfseries\color{accent} Arnav Kirti}\hfill{\small\color{muted} Academic research CV}\par\vspace{-1pt}
+\cvsection{Selected computational and engineering projects (continued)}
+\entry{Material selection and design optimisation of FDM structures}{MTC-300 (A)}
+\subline{Engineering Analysis \& Design \enspace$|$\enspace Group project}
+\begin{cvitems}
+  \item Applied Ashby material-selection principles and a 27-case factorial finite element study of a 3D-printed drone arm across polymer material, infill and thickness; used ANOVA and Tukey HSD to examine factor effects.
+\end{cvitems}
+
+\entry{Smart Keychain -- IoT prototype}{TMI-101, 2023}
+\subline{Tinkering and Mentoring \enspace$|$\enspace Group project \enspace$|$\enspace Supervisor: Prof. Rahul Thakur}
+\begin{cvitems}
+  \item Co-developed and tested a XIAO ESP32-C3 key-finder prototype using Arduino firmware, Wi-Fi, a breadboard circuit and an HTML interface to remotely trigger buzzer and LED feedback; documented the design in a course poster.
+\end{cvitems}
+
+\cvsection{Teaching and mentoring}
+\entry{Undergraduate Teaching Assistant -- CSE-101}{Jan--May 2025}
+\subline{Academic Reinforcement Program, IIT Roorkee}
+\begin{cvitems}
+  \item Selected on the basis of an A+ in Data Structures and Algorithms; mentored BS-MS Physics juniors in algorithmic problem solving and C++ programming, preparing supplementary learning materials.
+\end{cvitems}
+
+\cvsection{Open-source and software engineering experience}
+\entry{Summer of Bitcoin -- Shopstr}{May--Sep 2026}
+\begin{cvitems}
+  \item Top-3 all-time contributor (93 commits); built GitHub Actions CI merge gates, helping expand the test suite to 2,610 passing tests with 98\% parser statement coverage.
+\end{cvitems}
+\entry{Open Source Contributor -- OWASP BLT}{2025--2026}
+\begin{cvitems}
+  \item Top-10 contributor across project repositories; collaborated with a global developer community on reviewed changes, security tooling and code quality.
+\end{cvitems}
+\entry{Software engineering internships}{Apr--Jul 2025}
+\subline{M2ai; BlockseBlock}
+\begin{cvitems}
+  \item Developed production web and API integrations and Rust-based backend components; worked in cross-functional teams on software performance and maintainability.
+\end{cvitems}
+
+\cvsection{Technical skills}
+\skill{Scientific computing:}{Python (NumPy, SciPy, pandas, scikit-learn, statsmodels, Matplotlib), MATLAB, C/C++.}
+\skill{Modelling and analysis:}{ANSYS Mechanical, SIMTRA, Monte Carlo methods, finite element modelling, machine learning, grouped cross-validation, statistical design of experiments.}
+\skill{Software engineering:}{Git/GitHub, GitHub Actions, Linux, Bash, TypeScript/JavaScript, Rust, PostgreSQL.}
+
+\cvsection{Leadership and selected honours}
+\begin{cvitems}
+  \item \textbf{Taekwondo:} Four-time national participant; national gold (2017), silver (2019) and bronze (2024); second-degree black belt (DAN II).
+  \item \textbf{Campus leadership:} Joint Secretary (Development), Cultural Council (2025--26); Executive Member (Development), Students' Technical Council (2024--25).
+  \item \textbf{Technical distinctions:} ETHGlobal Agentic Ethereum, Coinbase AgentKit pool prize (2025); StackTooDeep V2.0 Open and UniDAO track winner (2025); StackTooDeep Freshers' Track winner (2024); Tech GC ICICI Bank problem statement, first runner-up (2025).
+\end{cvitems}
+\vspace{1pt}\textbf{Languages:} English (SRW) and Hindi (SRW).
+
+\end{document}

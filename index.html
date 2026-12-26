@@ -1,489 +1,177 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Arnav Kirti — Full-stack &amp; Bitcoin engineer</title>
-  <meta name="description"
-    content="Arnav Kirti — full-stack and Bitcoin/web3 engineer, IIT Roorkee '27. Summer of Bitcoin '26 (#2 all-time Shopstr contributor, 67 merged PRs), top-10 OWASP BLT contributor.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Arnav Kirti — Computational Materials Science</title>
+  <meta name="description" content="Arnav Kirti, undergraduate researcher at IIT Roorkee. Computational materials science, physics-based modelling, scientific machine learning, and uncertainty quantification.">
+  <meta name="theme-color" content="#fbfbf9">
   <link rel="canonical" href="https://arnavkirti.github.io/">
-
-  <!-- Link previews (LinkedIn, X, Slack, WhatsApp). og.png must sit next to this file. -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arnavkirti.github.io/">
-  <meta property="og:title" content="Arnav Kirti — Full-stack & Bitcoin engineer">
-  <meta property="og:description" content="IIT Roorkee '27 · Summer of Bitcoin '26 (67 merged PRs to Shopstr)">
-  <meta property="og:image" content="https://arnavkirti.github.io/og.png">
+  <meta property="og:title" content="Arnav Kirti — Computational Materials Science">
+  <meta property="og:description" content="Research portfolio · Indian Institute of Technology Roorkee · Materials modelling, scientific ML and numerical simulation.">
+  <meta property="og:image" content="https://arnavkirti.github.io/research-og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ArnavKirti">
-  <meta name="twitter:title" content="Arnav Kirti — Full-stack & Bitcoin engineer">
-  <meta name="twitter:description" content="IIT Roorkee '27 · Summer of Bitcoin '26 (67 merged PRs to Shopstr)">
-  <meta name="twitter:image" content="https://arnavkirti.github.io/og.png">
-
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23c2410c'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif'>A</text></svg>">
-
-  <!-- =====================================================================
-     EDIT YOUR CONTENT HERE. This block is the only part you need to touch.
-     - Add an item: copy a { ... }, paste it, change the text.
-     - Remove an item: delete its { ... },
-     - Leave link: "" if there's no link — it just won't show one.
-     - Projects: optional  demo: "https://..."  shows a "Live demo" link;
-       optional  private: "..."  shows a muted note when there is no repo link.
-     - Delete a whole section's items (make it [] ) and it disappears.
-     ===================================================================== -->
-  <script>
-    const SITE = {
-      name: "Arnav Kirti",
-      about: "Final-year B.Tech at IIT Roorkee. I build full-stack and Bitcoin/web3 products, and I like testing them properly: #2 all-time contributor to Shopstr in Summer of Bitcoin '26 (67 merged PRs), top-10 contributor to OWASP BLT, multiple hackathon wins, 2nd Dan black belt in taekwondo.",
-
-      // Shown as a highlighted line under the intro. Set to "" to hide.
-      status: "Looking for full-time software engineering roles · open to remote",
-
-      // Shown as buttons under the status line.
-      cta: [
-        { label: "Email me", url: "mailto:arnav.tkd@gmail.com" },
-        { label: "Resume", url: "resume.pdf" },
-        { label: "Web3 resume", url: "resume-web3.pdf" }
-      ],
-
-      links: [
-        { label: "GitHub", url: "https://github.com/arnavkirti" },
-        { label: "LinkedIn", url: "https://www.linkedin.com/in/arnav-kirti-49616a1b9/" },
-        { label: "X", url: "https://x.com/ArnavKirti" }
-      ],
-
-      experience: [
-        {
-          role: "Open Source Contributor", org: "Summer of Bitcoin · Shopstr", date: "May – Aug 2026",
-          link: "https://github.com/shopstr-eng/shopstr/pulls?q=is%3Apr+author%3Aarnavkirti+is%3Amerged",
-          note: "#2 all-time contributor to Shopstr, a Bitcoin/Nostr marketplace: 67 merged PRs (93 commits, 39K+ lines). Built the GitHub Actions CI merge gate and scaled the suite to 2,610 Jest tests, with 98% coverage on parsers."
-        },
-        {
-          role: "Open Source Contributor", org: "OWASP BLT", date: "Dec 2025 – Mar 2026",
-          link: "https://git.owaspblt.org/BLT",
-          note: "Top-10 contributor to OWASP's Bug Logging Tool: 142 commits (9th of 254) across the BLT, NetGuardian, Leaf and Ideas repos. Shipped peer-reviewed PRs, reviewed others' PRs, and was offered an internship by the project."
-        },
-        {
-          role: "Full Stack Developer Intern", org: "M2ai", date: "May – Jul 2025", link: "",
-          note: "Shipped React + AWS features, cut UI latency by up to 50% and integrated Stripe payments."
-        },
-        {
-          role: "Blockchain Developer Intern", org: "BlockseBlock", date: "Jun – Jul 2025", link: "",
-          note: "Built Rust/Motoko canisters and React front ends for end-to-end dApps on the Internet Computer."
-        },
-        {
-          role: "Front End Developer", org: "Orbit Opportunity and Media", date: "Apr – Jun 2025", link: "",
-          note: "Angular and React interfaces and reusable components; reduced load time by 30%."
-        }
-      ],
-
-      projects: [
-        {
-          name: "Bitcoin Runes Prediction Market", award: "Tech GC '25 · 1st runner-up", link: "", private: "Code on request",
-          note: "Trustless event betting natively on Bitcoin using Runes, with oracle-based settlement and instant payouts across 10+ live testnet markets.",
-          tags: ["TypeScript", "Bitcoin.js", "Runes", "Xverse", "React"]
-        },
-        {
-          name: "Defi-Dojo", award: "ETHGlobal · AgentKit prize", link: "https://github.com/arnavkirti/DeFi-Dojo",
-          note: "Gamified DeFi playground with AI agent tutors: simulate swaps, staking and flash loans without risking real funds.",
-          tags: ["Next.js", "Solidity", "Coinbase AgentKit", "TheGraph"]
-        },
-        {
-          name: "HelixScan", award: "", link: "https://github.com/arnavkirti/HelixScan",
-          note: "Solana-to-PostgreSQL indexer on Helius webhooks, with a Go/Fiber backend in Docker. 99% webhook delivery reliability for 10+ early testers.",
-          tags: ["Go", "Fiber", "PostgreSQL", "Docker", "Next.js"]
-        },
-        {
-          name: "UnifyERP", award: "Tech GC '25 · 1st runner-up", link: "https://github.com/arnavkirti/UnifyERP",
-          note: "ERP middleware built for an ICICI Bank problem statement: one API layer that maps SAP and Oracle data into a unified schema, cutting integration time by 60%.",
-          tags: ["Node.js", "Python", "OAuth 2.0", "JSON Schema"]
-        },
-        {
-          name: "Food Waste Classifier", award: "", link: "", private: "Code on request",
-          note: "Image + text model that sorts hostel food waste with 70% accuracy, served in a Flask + React trends dashboard.",
-          tags: ["TensorFlow", "OpenCV", "Flask", "React"]
-        },
-        {
-          name: "Compresso", award: "", link: "https://github.com/arnavkirti/Compresso",
-          note: "Huffman, RLE and LZ77 compression (up to 40% smaller files), with visual explanations of each algorithm.",
-          tags: ["React", "NestJS", "TypeScript"]
-        }
-      ],
-
-      // Shown under the project list. Set to "" to hide.
-      moreProjects: "https://github.com/arnavkirti?tab=repositories",
-
-      achievements: [
-        { title: "ETHGlobal Agentic Ethereum — Coinbase AgentKit pool prize", date: "2025" },
-        { title: "Tech GC '25 — 1st runner-up, ICICI Bank and BlockseBlock problem statements", date: "2025" },
-        { title: "StackTooDeep V2.0 — Open Track and UniDAO Track winner (Aura-Land)", date: "2025" },
-        { title: "StackTooDeep — Freshers' Track winner", date: "2024" },
-        { title: "Blockathon, Cognizance — 2nd runner-up", date: "" },
-        { title: "Taekwondo — 2nd Dan black belt; National gold (2017), silver (2019), bronze (2024)", date: "" }
-      ],
-
-      campus: [
-        { role: "Joint Secretary, Development", org: "Cultural Council", date: "2025 – 26" },
-        { role: "Executive Member, Development", org: "Students' Technical Council (portal for 1000+ students)", date: "2024 – 25" },
-        { role: "Frontend Developer", org: "Appetizer", date: "2024 – 25" },
-        { role: "Teaching Assistant, CSE-101 (DSA)", org: "Academic Reinforcement Program", date: "2025" }
-      ],
-
-      // Blog: write the post as a Markdown file in the blog/ folder,
-      // then add one line here. "slug" = the file name without .md
-      writing: [
-        {
-          title: "From GSoC Rejections to Summer of Bitcoin", date: "May 2026",
-          link: "https://medium.com/@0x-ar3s/from-gsoc-rejections-to-summer-of-bitcoin-3f8dc755ccd1"
-        },
-        {
-          title: "Confusing Heritage with Hardship", date: "May 2026",
-          link: "https://medium.com/@0x-ar3s/confusing-heritage-with-hardship-fe097170c052"
-        },
-        {
-          title: "Open Source Journey: Contributing to OWASP BLT", date: "Mar 2026",
-          link: "https://dev.to/owaspblt/open-source-journey-contributing-to-owasp-blt-498c"
-        },
-        {
-          title: "A Practical Guide to Writing Gas-Efficient Solidity", date: "Jun 2025",
-          slug: "practical-guide-writing-gas-efficient-solidity-smart-contracts"
-        }
-      ]
-    };
-  </script>
-  <!-- ======================= END OF CONTENT ============================== -->
-
-  <style>
-    :root {
-      --bg: #fbfbf9;
-      --fg: #1b1b1b;
-      --muted: #5c5c5c;
-      --line: #e7e6e1;
-      --accent: #c2410c;
-      --chip: #f1f0ec;
-      --accent-soft: rgba(194, 65, 12, 0.08);
-      --on-accent: #ffffff;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111111;
-        --fg: #ececec;
-        --muted: #a8a8a8;
-        --line: #2a2a2a;
-        --accent: #fb923c;
-        --chip: #1e1e1e;
-        --accent-soft: rgba(251, 146, 60, 0.10);
-        --on-accent: #1b1b1b;
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    }
-
-    main {
-      max-width: 640px;
-      margin: 0 auto;
-      padding: 72px 20px 56px;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-      border-bottom: 1px solid var(--line);
-      transition: border-color .15s, color .15s;
-    }
-
-    a:hover {
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-
-    .mono {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    }
-
-    header h1 {
-      font-size: 28px;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-    }
-
-    header p {
-      color: var(--muted);
-      margin-top: 10px;
-    }
-
-    .status {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      margin-top: 18px;
-      padding: 10px 14px;
-      background: var(--accent-soft);
-      border-left: 2px solid var(--accent);
-      border-radius: 4px;
-      color: var(--fg);
-      font-size: 15px;
-    }
-
-    .status::before {
-      content: "";
-      flex: none;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #22c55e;
-      transform: translateY(-1px);
-    }
-
-    .cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
-    }
-
-    .cta a {
-      border: 1px solid var(--line);
-      border-radius: 6px;
-      padding: 7px 14px;
-      font-size: 14px;
-      font-weight: 500;
-    }
-
-    .cta a:first-child {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: var(--on-accent);
-    }
-
-    .cta a:first-child:hover {
-      color: var(--on-accent);
-      filter: brightness(1.08);
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 18px;
-      margin-top: 16px;
-      font-size: 14px;
-    }
-
-    section {
-      margin-top: 52px;
-    }
-
-    h2 {
-      font-size: 12px;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--muted);
-      padding-bottom: 10px;
-      margin-bottom: 4px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .item {
-      padding: 14px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .item:last-child {
-      border-bottom: 0;
-    }
-
-    .row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 16px;
-    }
-
-    .title {
-      font-weight: 500;
-    }
-
-    .org {
-      color: var(--muted);
-      font-weight: 400;
-    }
-
-    .date {
-      color: var(--muted);
-      font-size: 12.5px;
-      white-space: nowrap;
-    }
-
-    .note {
-      color: var(--muted);
-      font-size: 15px;
-      margin-top: 3px;
-    }
-
-    .badge {
-      color: var(--accent);
-      font-size: 12.5px;
-      margin-left: 8px;
-      font-weight: 400;
-    }
-
-    .extra {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 6px;
-      font-size: 13.5px;
-    }
-
-    .private {
-      color: var(--muted);
-      font-style: italic;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 8px;
-    }
-
-    .tags span {
-      font-size: 12px;
-      background: var(--chip);
-      color: var(--muted);
-      padding: 2px 8px;
-      border-radius: 4px;
-    }
-
-    .more {
-      margin-top: 14px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    .compact .item {
-      padding: 9px 0;
-    }
-
-    .compact .title {
-      font-weight: 400;
-    }
-
-    footer {
-      margin-top: 64px;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    @media (max-width: 520px) {
-      main {
-        padding-top: 48px;
-      }
-
-      .row {
-        flex-direction: column;
-        gap: 0;
-      }
-
-      .badge {
-        display: block;
-        margin: 2px 0 0;
-      }
-    }
-  </style>
+  <meta name="twitter:image" content="https://arnavkirti.github.io/research-og.png">
+  <meta name="twitter:title" content="Arnav Kirti — Computational Materials Science">
+  <meta name="twitter:description" content="Undergraduate researcher at IIT Roorkee · Computational materials science and scientific machine learning.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23c2410c'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' font-family='sans-serif' fill='white'%3EAK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="research.css">
 </head>
-
 <body>
-  <main id="app">
-    <!-- Shown only if JavaScript is off (and readable by simple crawlers). -->
-    <noscript>
-      <h1>Arnav Kirti</h1>
-      <p>Full-stack and Bitcoin/web3 engineer, IIT Roorkee '27. Summer of Bitcoin '26, #2 all-time Shopstr contributor.
-        Looking for full-time roles.</p>
-      <p><a href="mailto:arnav.tkd@gmail.com">Email</a> · <a href="resume.pdf">Resume</a> · <a
-          href="https://github.com/arnavkirti">GitHub</a> · <a
-          href="https://www.linkedin.com/in/arnav-kirti-49616a1b9/">LinkedIn</a></p>
-    </noscript>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
+      <header id="about" class="intro">
+        <h1>Arnav Kirti</h1>
+        <p class="role">Undergraduate researcher · IIT Roorkee</p>
+        <p class="lead">I'm a final-year B.Tech. student in Metallurgical &amp; Materials Engineering, interested in computational materials science, numerical modelling and scientific machine learning. My current research investigates process–defect relationships in metal additive manufacturing, with an emphasis on rigorous model validation.</p>
+        <p class="interests"><strong>Research interests:</strong> Computational materials science, physics-based and multiscale modelling, scientific ML, thin films and functional materials, uncertainty quantification.</p>
+        <div class="cta" aria-label="Contact and CV">
+          <a href="research-cv.pdf" download>Research CV</a>
+          <a href="mailto:arnav.tkd@gmail.com">Email me</a>
+          <a href="engineering.html">Software portfolio</a>
+        </div>
+        <nav class="links" aria-label="Profile links">
+          <a href="https://github.com/arnavkirti">GitHub</a>
+          <a href="https://www.linkedin.com/in/arnav-kirti-49616a1b9/">LinkedIn</a>
+          <a href="https://x.com/ArnavKirti">X</a>
+        </nav>
+        <nav class="section-nav" aria-label="Page sections">
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#honours">Honours</a>
+          <a href="#writing">Writing</a>
+        </nav>
+      </header>
+
+      <section id="research" class="section">
+        <h2>Research experience</h2>
+        <article class="featured">
+          <div class="row"><h3>Multimodal process monitoring &amp; X-ray CT-based defect analysis in WAAM</h3><span class="date mono">2026 – Present</span></div>
+          <div class="entry-meta"><span>Undergraduate research · Ongoing</span></div>
+          <p class="affiliation">Department of Metallurgical &amp; Materials Engineering, IIT Roorkee<br>Advisor: Dr. Gautam Agarwal</p>
+          <p>Investigating whether multimodal process signals can reliably predict defects in wire arc additive manufacturing, while accounting for spatial confounding and the reliability of X-ray CT-derived labels.</p>
+          <ul class="findings">
+            <li>Co-developed a registration pipeline for the published Orlyanchik et al. (2025) dataset, aligning robot, electrical, wire-feed and acoustic signals with X-ray CT across 90 mild-steel beads (1,350 usable segments).</li>
+            <li>Studied spatial confounding: coordinate-free process features predicted layer and bead position with R² values of 0.94 and 0.90, respectively. Refined height registration and interior-versus-boundary flaw classification.</li>
+            <li>Compared Random Forest, histogram gradient boosting and spline-based models using five-fold layer-group-held-out validation.</li>
+          </ul>
+          <p><strong>Finding:</strong> The Random Forest location-only baseline achieved a PR-AUC of 0.671, compared with 0.592 for process-only features, motivating more rigorous cross-build validation. These results are from ongoing research.</p>
+        </article>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Selected computational projects</h2>
+        <article class="project">
+          <div class="row"><h3>Monte Carlo simulation of Cu thin-film sputtering</h3><span class="date mono">2026 · A</span></div>
+          <div class="entry-meta">Thin Film Technology · MTL-536 · Group project</div>
+          <p>Investigated gas-phase particle transport and deposition with SIMTRA binary-collision Monte Carlo simulations of 10<sup>6</sup> particles per case across five target-to-substrate distances (10–20 cm).</p>
+          <p>Deposition particle-count variation decreased from 23.9% to 15.4%, while collection efficiency fell from 11.13% to 3.00%, illustrating the uniformity–efficiency trade-off.</p>
+        </article>
+        <article class="project">
+          <div class="row"><h3>Epistemic uncertainty quantification &amp; value of information</h3><span class="date mono">2026</span></div>
+          <div class="entry-meta">Computational reliability · Individual coursework</div>
+          <p>Implemented single-level and nested Monte Carlo simulations in Python to propagate aleatory and epistemic uncertainty in structural deflection, construct probability bounds and examine convergence.</p>
+          <p class="key-result">Upper failure-probability estimate: <strong>0.1386 → 0.0787</strong> as elastic-modulus uncertainty narrowed.</p>
+        </article>
+        <article class="project">
+          <div class="row"><h3>Material selection &amp; design optimisation of FDM structures</h3><span class="date mono">Grade A</span></div>
+          <div class="entry-meta">Engineering Analysis &amp; Design · MTC-300 · Group project</div>
+          <p>Applied Ashby material-selection principles and a 27-case factorial finite element study of a 3D-printed drone arm across polymer material, infill and thickness. Used ANOVA and Tukey HSD to examine factor effects.</p>
+        </article>
+        <article class="project">
+          <h3>Finite element analysis of high-temperature creep</h3>
+          <div class="entry-meta">Finite Element Modelling for Materials · MTL-316 · Group project</div>
+          <p>Studied tensile creep of Inconel 718 in ANSYS Mechanical using a temperature-dependent Norton constitutive law, examining stress and creep-strain distributions.</p>
+        </article>
+        <article class="project">
+          <div class="row"><h3>Smart Keychain — IoT prototype</h3><span class="date mono">2023</span></div>
+          <div class="entry-meta">Tinkering and Mentoring · TMI-101 · Group project</div>
+          <p>Co-developed and tested a XIAO ESP32-C3 key-finder prototype using Arduino firmware, Wi-Fi, a breadboard circuit and an HTML interface to remotely trigger buzzer and LED feedback. Documented the design in a course poster.</p>
+          <p class="subtle">Supervisor: Prof. Rahul Thakur</p>
+        </article>
+      </section>
+
+      <section id="education" class="section">
+        <h2>Education</h2>
+        <article class="education">
+          <div class="row"><h3>Indian Institute of Technology Roorkee</h3><span class="date mono">2023–2027 (expected)</span></div>
+          <div class="entry-meta">Roorkee, India</div>
+          <p>B.Tech. in Metallurgical &amp; Materials Engineering</p>
+          <h4>Selected coursework</h4>
+          <p class="coursework">Thin Film Technology (A); Engineering Analysis &amp; Design (A); Additive Manufacturing (A); Data Structures &amp; Algorithms (A+); Finite Element Modelling for Materials; AI/ML in Materials Engineering; Electrical and Electronic Materials; Introduction to Nanomaterials; Probability Methods in Engineering; Mathematics I–II; Characterisation Techniques for Materials.</p>
+        </article>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>Technical skills</h2>
+        <dl class="skill-list">
+          <div><dt>Scientific computing</dt><dd>Python, NumPy, SciPy, pandas, scikit-learn, statsmodels, Matplotlib, MATLAB, C/C++</dd></div>
+          <div><dt>Modelling &amp; simulation</dt><dd>ANSYS Mechanical, SIMTRA, Monte Carlo methods, finite element modelling</dd></div>
+          <div><dt>Data &amp; statistical analysis</dt><dd>Machine learning, grouped cross-validation, statistical design of experiments, ANOVA</dd></div>
+          <div><dt>Software engineering</dt><dd>Git/GitHub, GitHub Actions, Linux, Bash, TypeScript/JavaScript, Rust, PostgreSQL</dd></div>
+        </dl>
+      </section>
+
+      <section id="experience" class="section">
+        <h2>Teaching &amp; engineering experience</h2>
+        <article class="compact-entry">
+          <div class="row"><h3>Undergraduate Teaching Assistant — CSE-101</h3><span class="date mono">Jan–May 2025</span></div>
+          <div class="entry-meta">Academic Reinforcement Program · IIT Roorkee</div>
+          <p>Selected on the basis of an A+ in Data Structures and Algorithms; mentored BS-MS Physics juniors in algorithmic problem solving and C++ programming, and prepared supplementary learning materials.</p>
+        </article>
+        <article class="compact-entry">
+          <div class="row"><h3><a href="https://github.com/shopstr-eng/shopstr/pulls?q=is%3Apr+author%3Aarnavkirti+is%3Amerged">Summer of Bitcoin — Shopstr ↗</a></h3><span class="date mono">May–Sep 2026</span></div>
+          <div class="entry-meta">Open source</div>
+          <p>Top-3 all-time contributor (93 commits). Built GitHub Actions CI merge gates, helping expand the test suite to 2,610 passing tests with 98% parser statement coverage.</p>
+        </article>
+        <article class="compact-entry">
+          <div class="row"><h3><a href="https://git.owaspblt.org/BLT">OWASP BLT — Contributor ↗</a></h3><span class="date mono">2025–2026</span></div>
+          <div class="entry-meta">Open source</div>
+          <p>Top-10 contributor across project repositories; collaborated with a global developer community on reviewed changes, security tooling and code quality.</p>
+        </article>
+        <article class="compact-entry">
+          <div class="row"><h3>Software engineering internships</h3><span class="date mono">Apr–Jul 2025</span></div>
+          <div class="entry-meta">M2ai · BlockseBlock</div>
+          <p>Developed production web and API integrations and Rust-based backend components, working in cross-functional teams on performance and maintainability.</p>
+        </article>
+        <a class="text-link screen-only" href="engineering.html">View full software engineering portfolio →</a>
+      </section>
+
+      <section id="honours" class="section">
+        <h2>Leadership &amp; selected honours</h2>
+        <ul class="honours">
+          <li><strong>Taekwondo</strong><span>Second-degree black belt (DAN II); four-time national participant; national gold (2017), silver (2019) and bronze (2024).</span></li>
+          <li><strong>Campus leadership</strong><span>Joint Secretary (Development), Cultural Council (2025–26); Executive Member (Development), Students’ Technical Council (2024–25).</span></li>
+          <li><strong>Technical distinctions</strong><span>ETHGlobal Agentic Ethereum — Coinbase AgentKit pool prize (2025); StackTooDeep V2.0 Open and UniDAO track winner (2025); StackTooDeep Freshers’ Track winner (2024); Tech GC ICICI Bank problem statement, first runner-up (2025).</span></li>
+        </ul>
+      </section>
+      <section id="writing" class="section writing">
+        <h2>Writing</h2>
+        <!-- Add future Substack posts here using the same article format. -->
+        <article>
+          <div class="row"><h3><a href="https://medium.com/@0x-ar3s/from-gsoc-rejections-to-summer-of-bitcoin-3f8dc755ccd1">From GSoC Rejections to Summer of Bitcoin</a></h3><time class="date mono" datetime="2026-05">May 2026</time></div>
+        </article>
+        <article>
+          <div class="row"><h3><a href="https://medium.com/@0x-ar3s/confusing-heritage-with-hardship-fe097170c052">Confusing Heritage with Hardship</a></h3><time class="date mono" datetime="2026-05">May 2026</time></div>
+        </article>
+        <article>
+          <div class="row"><h3><a href="https://dev.to/owaspblt/open-source-journey-contributing-to-owasp-blt-498c">Open Source Journey: Contributing to OWASP BLT</a></h3><time class="date mono" datetime="2026-03">Mar 2026</time></div>
+        </article>
+        <article>
+          <div class="row"><h3><a href="post.html?p=practical-guide-writing-gas-efficient-solidity-smart-contracts">A Practical Guide to Writing Gas-Efficient Solidity</a></h3><time class="date mono" datetime="2025-06">Jun 2025</time></div>
+        </article>
+      </section>
+      <footer>
+        <span>© 2026 Arnav Kirti</span>
+        <a href="#about" class="screen-only">Back to top ↑</a>
+      </footer>
   </main>
-
-  <script>
-    const a = (text, url) => url ? `<a href="${url}"${url.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${text}</a>` : text;
-    const date = d => d ? `<span class="date mono">${d}</span>` : "";
-    const section = (title, items, cls = "", after = "") =>
-      items && items.length ? `<section class="${cls}"><h2>${title}</h2>${items.join("")}${after}</section>` : "";
-
-    const experience = (SITE.experience || []).map(x => `
-    <div class="item">
-      <div class="row"><span class="title">${x.role} <span class="org">· ${a(x.org, x.link)}</span></span>${date(x.date)}</div>
-      ${x.note ? `<p class="note">${x.note}</p>` : ""}
-    </div>`);
-
-    const projects = (SITE.projects || []).map(x => {
-      const extra = [
-        x.demo ? a("Live demo ↗", x.demo) : "",
-        !x.link && x.private ? `<span class="private">${x.private}</span>` : ""
-      ].filter(Boolean);
-      return `
-    <div class="item">
-      <div class="row"><span class="title">${a(x.name, x.link)}${x.award ? `<span class="badge">${x.award}</span>` : ""}</span></div>
-      ${x.note ? `<p class="note">${x.note}</p>` : ""}
-      ${extra.length ? `<div class="extra">${extra.join("")}</div>` : ""}
-      ${x.tags && x.tags.length ? `<div class="tags mono">${x.tags.map(t => `<span>${t}</span>`).join("")}</div>` : ""}
-    </div>`;
-    });
-    const moreProjects = SITE.moreProjects ? `<p class="more">${a("More projects on GitHub →", SITE.moreProjects)}</p>` : "";
-
-    const achievements = (SITE.achievements || []).map(x => `
-    <div class="item"><div class="row"><span class="title">${x.title}</span>${date(x.date)}</div></div>`);
-
-    const campus = (SITE.campus || []).map(x => `
-    <div class="item"><div class="row"><span class="title">${x.role} <span class="org">· ${x.org}</span></span>${date(x.date)}</div></div>`);
-
-    const writing = (SITE.writing || []).map(x => `
-    <div class="item"><div class="row"><span class="title">${a(x.title, x.link || (x.slug ? `post.html?p=${x.slug}` : ""))}</span>${date(x.date)}</div></div>`);
-
-    document.getElementById("app").innerHTML = `
-    <header>
-      <h1>${SITE.name}</h1>
-      <p>${SITE.about}</p>
-      ${SITE.status ? `<p class="status">${SITE.status}</p>` : ""}
-      ${SITE.cta && SITE.cta.length ? `<div class="cta">${SITE.cta.map(l => a(l.label, l.url)).join("")}</div>` : ""}
-      <nav class="links">${(SITE.links || []).map(l => a(l.label, l.url)).join("")}</nav>
-    </header>
-    ${section("Experience", experience)}
-    ${section("Projects", projects, "", moreProjects)}
-    ${section("Achievements", achievements, "compact")}
-    ${section("Campus", campus, "compact")}
-    ${section("Writing", writing, "compact")}
-    <footer>© ${new Date().getFullYear()} ${SITE.name}</footer>
-  `;
-  </script>
 </body>
-
 </html>
